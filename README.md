@@ -1,19 +1,19 @@
 # Olympus Assets
 
-Identidade visual pública do Olympus Homelab. Apenas recursos gráficos, sem dados internos de infraestrutura.
+Identidade visual oficial do Olympus Homelab. Artes ilustradas originais, sem dados internos de infraestrutura.
 
-![Olympus](brand/olympus-homelab.svg)
+<p align="center"><img src="brand/olympus-homelab.png" width="320" alt="Olympus Homelab"></p>
 
-## Emblemas
+## Nodes
 
-| Zeus | Hades |
+| Zeus — Production Node | Hades — Lab Node |
 |---|---|
-| ![Zeus](nodes/zeus.svg) | ![Hades](nodes/hades.svg) |
+| <img src="nodes/zeus.png" width="300" alt="Zeus"> | <img src="nodes/hades.png" width="300" alt="Hades"> |
 
-| Poseidon | Atlas |
+| Poseidon — Compute Node | Atlas — Storage Node |
 |---|---|
-| ![Poseidon](nodes/poseidon.svg) | ![Atlas](nodes/atlas.svg) |
+| <img src="nodes/poseidon.png" width="300" alt="Poseidon"> | <img src="nodes/atlas.png" width="300" alt="Atlas"> |
 
 ## Uso
 
-Os emblemas são SVGs estáticos, destinados à documentação e às notas do Proxmox. Use a URL raw pública de cada arquivo.
+Utilize os arquivos PNG originais pelas URLs raw públicas nas notas do Proxmox. Os SVGs provisórios foram retirados da versão atual.
